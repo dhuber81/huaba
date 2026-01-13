@@ -10,7 +10,7 @@
   "pluginUrl": "https://github.com/dhuber81/huaba",
   "manualUrl": "https://github.com/dhuber81/huaba",
   "sourceUrl": "https://github.com/dhuber81/huaba",
-  "donateUrl": "",
+  "donateUrl": "http://paypal.me/DanielHuber81",
   "changelogUrl": "",
   "modules": [
     {
@@ -31,3 +31,4 @@
     }
   ]
 }
+
